@@ -110,3 +110,5 @@ Protocol details and limitations:
 - [APK provenance](research/apk-provenance.json)
 
 App binaries, decompiled source, and account captures are excluded from this repository. The client is an independent Python implementation based on the documented wire behavior. `mqtt-ca.pem` contains public RapidSSL/DigiCert CA certificates, not private keys. The garage icon is original project artwork, not Skylink branding.
+
+The MQTT broker may omit its intermediate certificate. The bundle includes DigiCert's public [RapidSSL G5 intermediate](https://cacerts.digicert.com/RapidSSLG5TLSRSA4096SHA3842022CA1.crt.pem) and [DigiCert TLS RSA4096 Root G5](https://cacerts.digicert.com/DigiCertTLSRSA4096RootG5.crt.pem) alongside the previous chain. Certificate and hostname verification remain enabled.
